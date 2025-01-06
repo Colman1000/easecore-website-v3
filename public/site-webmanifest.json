@@ -1,0 +1,22 @@
+{
+  "name": "EaseCore Limited",
+  "short_name": "EaseCore",
+  "description": "EaseCore Limited specializes in creating cutting-edge software solutions for businesses, schools, and organizations. Our mission is to deliver innovative technology to help you succeed.",
+  "start_url": "/",
+  "theme_color": "#293D5A",
+  "background_color": "#293D5A",
+  "scope": "/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

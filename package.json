@@ -1,0 +1,33 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/devtools": "latest",
+    "@nuxtjs/robots": "^5.1.0",
+    "@vueuse/core": "^12.3.0",
+    "@vueuse/motion": "^2.2.6",
+    "@vueuse/nuxt": "^12.3.0",
+    "aos": "2.3.4",
+    "nuxt": "^3.15.0",
+    "nuxt-aos": "1.2.5",
+    "nuxt-lucide-icons": "1.0.5",
+    "vue": "latest",
+    "vue-router": "latest"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.12.2",
+    "@types/aos": "^3.0.7",
+    "@types/node": "^22.10.5",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17"
+  }
+}

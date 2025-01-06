@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AR:wght@100..400&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply text-dark bg-light;
+    }
+}
+
+@layer components {
+    .btn {
+        @apply px-6 py-2 rounded-full transition-colors;
+    }
+
+    .btn-primary {
+        @apply bg-primary text-white hover:bg-secondary;
+    }
+
+    .btn-outline {
+        @apply border-2 border-primary text-primary hover:bg-primary hover:text-white;
+    }
+}
+
+.cursive {
+    font-family: "Playwrite AR", cursive;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 100;
+}
