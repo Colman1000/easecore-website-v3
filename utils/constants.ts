@@ -47,12 +47,12 @@ export const services: Service[] = [
 		description: 'Enhance your online presence with strategic digital branding solutions',
 		icon: LucideSparkle
 	},
-	{
-		id: 'cloud-solutions',
-		title: 'Cloud Solutions',
-		description: 'Scalable cloud solutions to optimize your business operations',
-		icon: LucideCloudCog
-	}
+	// {
+	// 	id: 'cloud-solutions',
+	// 	title: 'Cloud Solutions',
+	// 	description: 'Scalable cloud solutions to optimize your business operations',
+	// 	icon: LucideCloudCog
+	// }
 ] as const;
 
 export const ProjectCategories = [ 'Education', 'Healthcare', 'Government', 'E-Commerce'] as const ;
