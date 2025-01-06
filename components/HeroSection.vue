@@ -14,7 +14,7 @@
           Empower your enterprise with cutting-edge solutions that drive growth,
           efficiency, and digital transformation.
         </p>
-        <div class="flex flex-col sm:flex-row gap-4">
+        <div class="flex flex-row gap-4 justify-center md:justify-start">
           <NuxtLink to="#call-to-action" class="bg-primary text-white px-8 py-4 rounded-full hover:bg-secondary transition-colors">
             Start Your Journey
           </NuxtLink>

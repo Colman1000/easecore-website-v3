@@ -1,6 +1,6 @@
 <template>
   <header class="fixed w-full bg-transparent transition-all duration-300 z-50"
-          :class="{ 'bg-white/80 backdrop-blur-sm shadow-md': scrolled }">
+          :class="{ 'bg-white/80 backdrop-blur-sm shadow-md': scrolled || isMobileMenuOpen }">
     <nav class="container mx-auto px-4 py-4 flex items-center justify-between">
       <NuxtLink to="/" class="text-2xl font-bold text-primary cursive">
         EaseCore
@@ -31,7 +31,7 @@
 
     <!-- Mobile Menu -->
     <div v-if="isMobileMenuOpen"
-         class="md:hidden absolute top-full left-0 w-full bg-white shadow-lg py-4">
+         class="md:hidden absolute top-full left-0 w-full bg-white/95 backdrop-blur-sm shadow-md py-4">
       <div class="container mx-auto px-4 space-y-4">
         <NuxtLink v-for="item in navItems"
                   :key="item.id"
@@ -39,7 +39,7 @@
                   class="block text-dark hover:text-primary py-2">
           {{ item.label }}
         </NuxtLink>
-        <NuxtLink to="#call-to-action" class="w-full bg-primary text-white px-6 py-2 rounded-full hover:bg-secondary transition-colors">
+        <NuxtLink to="#call-to-action" class=" my-4 w-full bg-primary text-white px-6 py-2 rounded-full hover:bg-secondary transition-colors">
           Book Consultation
         </NuxtLink>
       </div>
