@@ -4,6 +4,7 @@
     <AboutSection />
     <ServicesGrid />
     <ProjectsShowcase />
+    <PricingSection />
     <TestimonialsSection />
     <InteractiveMap />
     <CTASection/>

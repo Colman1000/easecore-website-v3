@@ -1,6 +1,5 @@
 import type { Service } from "~/types";
 import {
-	LucideCloudCog,
 	LucideCpu,
 	LucideDock,
 	LucideHeadset,

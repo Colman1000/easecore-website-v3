@@ -10,6 +10,7 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
+    "@emailjs/browser": "^4.4.1",
     "@nuxt/devtools": "latest",
     "@nuxtjs/robots": "^5.1.0",
     "@vueuse/core": "^12.3.0",

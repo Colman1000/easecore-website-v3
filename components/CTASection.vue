@@ -103,7 +103,9 @@
 </template>
 
 <script setup lang="ts">
+import emailjs from '@emailjs/browser';
 import {LucideHeadset, LucideBookOpenCheck} from 'lucide-vue-next'
+const runtimeConfig = useRuntimeConfig()
 
 interface FormData {
   fullName: string;
@@ -122,13 +124,25 @@ const formData = ref<FormData>({
   message: ''
 });
 
-
 const handleSubmit = async () => {
   loading.value = true;
   try {
-    // Simulate API call
-    await new Promise(resolve => setTimeout(resolve, 2000));
-    console.log('Form submitted:', formData.value);
+
+    await emailjs.send(
+        runtimeConfig.public.emailService,
+        runtimeConfig.public.emailTemplate,
+        {
+          name: formData.value.fullName,
+          company: formData.value.companyName,
+          email: formData.value.email,
+          inquiry: formData.value.serviceType,
+          details: formData.value.message,
+        },
+        {
+          publicKey: runtimeConfig.public.emailKey
+        },
+    );
+
     // Reset form
     formData.value = {
       fullName: '',
@@ -137,8 +151,10 @@ const handleSubmit = async () => {
       serviceType: '',
       message: ''
     };
+    alert('Email Sent');
   } catch (error) {
     console.error('Error submitting form:', error);
+    alert('Something went wrong');
   } finally {
     loading.value = false;
   }

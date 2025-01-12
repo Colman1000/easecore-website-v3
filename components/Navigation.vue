@@ -10,11 +10,11 @@
       <div class="hidden md:flex items-center space-x-8">
         <NuxtLink v-for="item in navItems"
                   :key="item.id"
-                  :to="item.path"
+                  :to="r(item.path)"
                   class="text-dark hover:text-primary transition-colors">
           {{ item.label }}
         </NuxtLink>
-        <NuxtLink to="#call-to-action" class="bg-primary text-white px-6 py-2 rounded-full hover:bg-secondary transition-colors">
+        <NuxtLink :to="r('#call-to-action')" class="bg-primary text-white px-6 py-2 rounded-full hover:bg-secondary transition-colors">
           Book Consultation
         </NuxtLink>
       </div>
@@ -35,11 +35,11 @@
       <div class="container mx-auto px-4 space-y-4">
         <NuxtLink v-for="item in navItems"
                   :key="item.id"
-                  :to="item.path"
+                  :to="r(item.path)"
                   class="block text-dark hover:text-primary py-2">
           {{ item.label }}
         </NuxtLink>
-        <NuxtLink to="#call-to-action" class=" my-4 w-full bg-primary text-white px-6 py-2 rounded-full hover:bg-secondary transition-colors">
+        <NuxtLink :to="r('#call-to-action')" class=" my-4 w-full bg-primary text-white px-6 py-2 rounded-full hover:bg-secondary transition-colors">
           Book Consultation
         </NuxtLink>
       </div>
@@ -51,6 +51,7 @@
 import {LucideAlignLeft, LucideX} from 'lucide-vue-next'
 const scrolled = ref(false);
 const isMobileMenuOpen = ref(false);
+const route = useRoute();
 
 const navItems = [
   {id: 'about', label: 'About', path: '#about'},
@@ -62,6 +63,10 @@ const navItems = [
 const toggleMobileMenu = () => {
   isMobileMenuOpen.value = !isMobileMenuOpen.value;
 };
+
+const r = (path: string): string => {
+  return route.path.trim() == '/' ? path : `/${path}`;
+}
 
 onMounted(() => {
   window.addEventListener('scroll', () => {

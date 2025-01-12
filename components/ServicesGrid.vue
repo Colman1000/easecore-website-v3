@@ -5,7 +5,7 @@
         Our Services
       </h2>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <a href="#call-to-action" v-for="(service, index) in services"
+        <div v-for="(service, index) in services"
              :key="service.id"
            data-aos="fade-up"
            :data-aos-delay="(index + 1) * 50"
@@ -15,7 +15,7 @@
           </div>
           <h3 class="text-xl font-semibold my-3">{{ service.title }}</h3>
           <p class="text-dark/70">{{ service.description }}</p>
-        </a>
+        </div>
       </div>
     </div>
   </section>

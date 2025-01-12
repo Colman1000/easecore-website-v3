@@ -34,4 +34,14 @@ export default defineNuxtConfig({
 	typescript: {
 		strict: true
 	},
+	runtimeConfig: {
+		// Keys within public, will be also exposed to the client-side
+		public: {
+			emailService: '',
+			emailTemplate: '',
+			emailLetterTemplate: '',
+			emailKey: '',
+		}
+	}
+	
 });

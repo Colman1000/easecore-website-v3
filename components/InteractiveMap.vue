@@ -1,5 +1,5 @@
 <template>
-  <section class="py-20 bg-gray-50">
+  <section id="contact" class="py-20 bg-gray-50">
     <div class="container mx-auto px-4">
       <h2 class="text-3xl font-bold mb-6">Come Visit Our Office</h2>
 
@@ -15,15 +15,15 @@
         </div>
       </div>
       <div class="flex flex-col md:flex-row md:justify-center m-8 gap-8">
-        <nuxt-link to="tel:+2348123719114" class="flex items-center gap-2 bg-primary/5 outline outline-primary/15 rounded-full py-2 px-4 text-primary cursor-pointer select-none w-fit">
+        <nuxt-link to="tel:+2348123719114" class="text-sm flex items-center gap-2 bg-primary/5 outline outline-primary/15 rounded-full py-2 px-4 text-primary cursor-pointer select-none w-fit">
           <LucidePhone class="w-4 h-4 text-primary"/>
           <span>+234 8123 719 114</span>
         </nuxt-link>
-        <nuxt-link to="mailto:yo@easecore.online" class="flex items-center gap-2 bg-primary/5 outline outline-primary/15 rounded-full py-2 px-4 text-primary cursor-pointer select-none w-fit">
+        <nuxt-link to="mailto:yo@easecore.online" class="text-sm flex items-center gap-2 bg-primary/5 outline outline-primary/15 rounded-full py-2 px-4 text-primary cursor-pointer select-none w-fit">
           <LucideMail class="w-4 h-4 text-primary"/>
           <span>yo@easecore.online</span>
         </nuxt-link>
-        <p class="flex items-center gap-2 bg-primary/5 outline outline-primary/15 rounded-full py-2 px-4 text-primary cursor-pointer select-none w-fit">
+        <p class="text-sm flex items-center gap-2 bg-primary/5 outline outline-primary/15 rounded-full py-2 px-4 text-primary cursor-pointer select-none w-fit">
           <LucideMapPin class="w-4 h-4 text-primary"/>
           <span>No 40 Peter Effiong Street, Kurudu F.C.T Abuja</span>
         </p>

@@ -34,3 +34,8 @@
     font-style: normal;
     font-weight: 100;
 }
+
+:root{
+    --quantity: 0;
+    --position: 0;
+}

@@ -5,6 +5,15 @@
       <ParticlesBackground />
     </div>
 
+    <div class="absolute h-16 w-full bottom-0 bg-white rounded-t-full grid place-items-center">
+      <div class="animate-bounce-fade relative">
+        <ArrowDownToDot class="w-6 h-6 text-gray-800 animate-pulse"/>
+        <div class="absolute top-0 left-0 w-full h-full opacity-50">
+          <ArrowDownToDot class="w-6 h-6 text-gray-400"/>
+        </div>
+      </div>
+    </div>
+
     <div class="container mx-auto px-4 relative z-10">
       <div class="max-w-3xl">
         <h1 class="text-4xl md:text-6xl font-bold text-dark mb-6">
@@ -28,5 +37,23 @@
 </template>
 
 <script setup lang="ts">
-// ParticlesBackground component implementation would go here
+import {ArrowDownToDot} from "lucide-vue-next"
 </script>
+
+
+<style scoped>
+.animate-bounce-fade {
+  animation: bounce-fade 2s infinite;
+}
+
+@keyframes bounce-fade {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translateY(-12px);
+    opacity: 1;
+  }
+}
+</style>

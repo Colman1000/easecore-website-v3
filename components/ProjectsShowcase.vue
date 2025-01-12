@@ -103,7 +103,8 @@ const filteredProjects = computed(() =>
                  class="w-full h-48 object-cover transform group-hover:scale-105 group-hover:backdrop-blur transition-transform"/>
             <div
                 class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 group-hover:backdrop-blur-md transition-all flex items-center justify-center">
-              <NuxtLink :to="`/case-study/${project.id}`"
+<!--              <NuxtLink :to="`/case-study/${project.id}`"-->
+              <NuxtLink to="#"
                         class="text-white border-2 border-white px-6 py-2 rounded-full hover:bg-white hover:text-primary transition-colors">
                 View Case Study
               </NuxtLink>
