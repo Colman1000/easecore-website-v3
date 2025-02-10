@@ -13,6 +13,7 @@ export interface Project {
 		label: string;
 	}[];
 	image: string;
+	url: string;
 }
 
 export interface Service {

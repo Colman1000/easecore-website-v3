@@ -54,4 +54,4 @@ export const services: Service[] = [
 	// }
 ] as const;
 
-export const ProjectCategories = [ 'Education', 'Healthcare', 'Government', 'E-Commerce'] as const ;
+export const ProjectCategories = [ 'Education', 'Healthcare', 'Government', 'E-Commerce', 'ERP'] as const ;

@@ -19,7 +19,8 @@ const projects: Project[] = [
       {value: '60%', label: 'Time Savings'},
       {value: '80%', label: 'Error Reduction'}
     ],
-    image: '/projects/zebitech.jpg'
+    image: '/projects/zebitech.jpg',
+    url: 'https://www.zebitech.com/',
   },
   {
     id: 'easypharmacy',
@@ -32,7 +33,22 @@ const projects: Project[] = [
       {value: '40%', label: 'Stock Turnover Increase'},
       {value: '25%', label: 'Order Fulfillment Speed'}
     ],
-    image: '/projects/easy.webp'
+    image: '/projects/easy.webp',
+    url: 'https://easypharmacysuite.web.app/',
+  },
+  {
+    id: 'qwikserve',
+    name: 'QwikServe',
+    description: 'Track sales, manage inventory, and order medical supplies directly from verified suppliers',
+    category: 'E-Commerce',
+    features: [ 'E Marketplace', 'Rider Management' ],
+    technologies: [ 'Flutter', 'Firebase', 'Google Maps'],
+    metrics: [
+      {value: '40%', label: 'Stock Turnover Increase'},
+      {value: '25%', label: 'Order Fulfillment Speed'}
+    ],
+    image: '/projects/qwikserve.png',
+    url: 'https://qwikserve.ng/',
   },
   {
     id: 'zerutram',
@@ -45,12 +61,27 @@ const projects: Project[] = [
       {value: '50%', label: 'Revenue Growth'},
       {value: '35%', label: 'Waste Collection Efficiency'}
     ],
-    image: '/projects/zerutram.jpg'
+    image: '/projects/zerutram.jpg',
+    url: '#',
   },
   {
-    id: 'qwikbuy',
-    name: 'QwikBuy',
-    description: 'A virtual marketplace where users buy products and have them delivered right at their doorstep',
+    id: 'cg',
+    name: 'Constellation Global - UK',
+    description: 'The future is a fully connected workforce',
+    category: 'ERP',
+    features: [ 'Intuitive UI', 'Cross border user management' ],
+    technologies: [ 'React', 'NestJS', 'MongoDB Atlas' ],
+    metrics: [
+      {value: '70%', label: 'User Retention'},
+      {value: '50%', label: 'Delivery Time Reduction'}
+    ],
+    image: '/projects/cg.png',
+    url: 'https://www.constellation-global.com/',
+  },
+  {
+    id: 'petrite',
+    name: 'Petrite',
+    description: 'For pet lovers, by pet lovers - Everything your pet needs to stay healthy and happy.',
     category: 'E-Commerce',
     features: [ 'User-friendly interface', 'Secure payment gateway', 'Real-time order tracking' ],
     technologies: [ 'Flutter', 'Firebase', 'Algolia' ],
@@ -58,7 +89,8 @@ const projects: Project[] = [
       {value: '70%', label: 'User Retention'},
       {value: '50%', label: 'Delivery Time Reduction'}
     ],
-    image: '/projects/qwik.webp'
+    image: '/projects/petrite.png',
+    url: 'https://www.petrite.ng/',
   }
 ];
 
@@ -104,9 +136,10 @@ const filteredProjects = computed(() =>
             <div
                 class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 group-hover:backdrop-blur-md transition-all flex items-center justify-center">
 <!--              <NuxtLink :to="`/case-study/${project.id}`"-->
-              <NuxtLink to="#"
+              <NuxtLink :to="project.url" :disabled="project.url === '#'" target="_blank"
+                        :class="{'': project.url === '#'}"
                         class="text-white border-2 border-white px-6 py-2 rounded-full hover:bg-white hover:text-primary transition-colors">
-                View Case Study
+                {{project.url === '#'? 'Redacted' : 'Visit'}}
               </NuxtLink>
             </div>
           </div>
