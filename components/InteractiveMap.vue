@@ -8,7 +8,7 @@
              data-aos="fade-up" :data-aos-delay="100">
           <iframe
               class="w-full h-[35rem] outline-4 outline-gray-500 hover:outline-primary"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3941.283991195215!2d7.544638875723719!3d8.94595729028191!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e0e22a365f141%3A0x46bfca8a85869135!2s40%20Adisun%20Hotel%20Rd%2C%20Kurudu%20900109%2C%20Federal%20Capital%20Territory!5e0!3m2!1sen!2sng!4v1722291110646!5m2!1sen!2sng"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.9359940714776!2d8.795121376059251!3d6.6548556933399565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x105b9537a7e92507%3A0x175b6226e859284a!2sEASECORE%20LIMITED!5e0!3m2!1sen!2sng!4v1739884275073!5m2!1sen!2sng"
               allowfullscreen loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
           ></iframe>
@@ -25,7 +25,7 @@
         </nuxt-link>
         <p class="text-sm flex items-center gap-2 bg-primary/5 outline outline-primary/15 rounded-full py-2 px-4 text-primary cursor-pointer select-none w-fit">
           <LucideMapPin class="w-4 h-4 text-primary"/>
-          <span>No 40 Peter Effiong Street, Kurudu F.C.T Abuja</span>
+          <span>EBLABOR CLOSE IBADAN STREET IGOLI OGOJA CROSS RIVER, NIGERIA</span>
         </p>
       </div>
     </div>

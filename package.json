@@ -8,6 +8,7 @@
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
+    "deploy": "bun run generate && firebase deploy --only hosting",
     "deploy-preview": "bun run generate && firebase hosting:channel:deploy staging"
   },
   "dependencies": {
