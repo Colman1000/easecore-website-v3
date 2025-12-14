@@ -14,12 +14,12 @@
             <button @click="scrollToForm"
                     class="bg-white text-primary px-8 py-3 rounded-full hover:bg-gray-100 transition-colors flex flex-row gap-4">
               <span>Book Consultation</span>
-              <LucideHeadset />
+              <LucideHeadset/>
             </button>
             <a href="#"
                class="border-2 border-white px-8 py-3 rounded-full hover:bg-white hover:text-primary transition-colors flex flex-row gap-4">
               <span>Download Brochure</span>
-              <LucideBookOpenCheck />
+              <LucideBookOpenCheck/>
             </a>
           </div>
         </div>
@@ -82,6 +82,9 @@
                         class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none disabled:bg-gray-100"></textarea>
             </div>
 
+            <!-- The reCAPTCHA widget -->
+            <div id="recaptcha-widget"></div>
+
             <button type="submit"
                     :disabled="loading"
                     class="w-full bg-primary text-white px-6 py-3 rounded-lg hover:bg-secondary transition-colors disabled:bg-primary/70 disabled:cursor-not-allowed">
@@ -104,8 +107,10 @@
 
 <script setup lang="ts">
 import emailjs from '@emailjs/browser';
-import {LucideHeadset, LucideBookOpenCheck} from 'lucide-vue-next'
+import { LucideBookOpenCheck, LucideHeadset } from 'lucide-vue-next'
+
 const runtimeConfig = useRuntimeConfig()
+const {$recaptcha} = useNuxtApp()
 
 interface FormData {
   fullName: string;
@@ -164,4 +169,11 @@ const scrollToForm = () => {
   const form = document.querySelector('#serviceType');
   form?.scrollIntoView({behavior: 'smooth'});
 };
+
+onMounted(() => {
+  // // Render reCAPTCHA on component mount
+  // $recaptcha.render('recaptcha-widget', (response: string) => {
+  //   console.log('reCAPTCHA completed:', response)
+  // })
+})
 </script>

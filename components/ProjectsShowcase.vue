@@ -8,20 +8,20 @@ const selectedCategory = ref<CategoryType>('All');
 const categories = [ 'All', ...ProjectCategories ] as const;
 
 const projects: Project[] = [
-  {
-    id: 'zebitech-exams',
-    name: 'Zebitech Exams',
-    description: 'Cutting-edge exams solution for all institutions',
-    category: 'Education',
-    features: [ 'Automated grading', 'Secure exam management', 'Customizable exam templates' ],
-    technologies: [ 'React', 'Laravel', 'MySQL' ],
-    metrics: [
-      {value: '60%', label: 'Time Savings'},
-      {value: '80%', label: 'Error Reduction'}
-    ],
-    image: '/projects/zebitech.jpg',
-    url: 'https://www.zebitech.com/',
-  },
+  // {
+  //   id: 'zebitech-exams',
+  //   name: 'Zebitech Exams',
+  //   description: 'Cutting-edge exams solution for all institutions',
+  //   category: 'Education',
+  //   features: [ 'Automated grading', 'Secure exam management', 'Customizable exam templates' ],
+  //   technologies: [ 'React', 'Laravel', 'MySQL' ],
+  //   metrics: [
+  //     {value: '60%', label: 'Time Savings'},
+  //     {value: '80%', label: 'Error Reduction'}
+  //   ],
+  //   image: '/projects/zebitech.jpg',
+  //   url: 'https://www.zebitech.com/',
+  // },
   {
     id: 'easypharmacy',
     name: 'EasyPharmacy',
@@ -64,34 +64,34 @@ const projects: Project[] = [
     image: '/projects/zerutram.jpg',
     url: '#',
   },
-  {
-    id: 'cg',
-    name: 'Constellation Global - UK',
-    description: 'The future is a fully connected workforce',
-    category: 'ERP',
-    features: [ 'Intuitive UI', 'Cross border user management' ],
-    technologies: [ 'React', 'NestJS', 'MongoDB Atlas' ],
-    metrics: [
-      {value: '70%', label: 'User Retention'},
-      {value: '50%', label: 'Delivery Time Reduction'}
-    ],
-    image: '/projects/cg.png',
-    url: 'https://www.constellation-global.com/',
-  },
-  {
-    id: 'petrite',
-    name: 'Petrite',
-    description: 'For pet lovers, by pet lovers - Everything your pet needs to stay healthy and happy.',
-    category: 'E-Commerce',
-    features: [ 'User-friendly interface', 'Secure payment gateway', 'Real-time order tracking' ],
-    technologies: [ 'Flutter', 'Firebase', 'Algolia' ],
-    metrics: [
-      {value: '70%', label: 'User Retention'},
-      {value: '50%', label: 'Delivery Time Reduction'}
-    ],
-    image: '/projects/petrite.png',
-    url: 'https://www.petrite.ng/',
-  }
+  // {
+  //   id: 'cg',
+  //   name: 'Constellation Global - UK',
+  //   description: 'The future is a fully connected workforce',
+  //   category: 'ERP',
+  //   features: [ 'Intuitive UI', 'Cross border user management' ],
+  //   technologies: [ 'React', 'NestJS', 'MongoDB Atlas' ],
+  //   metrics: [
+  //     {value: '70%', label: 'User Retention'},
+  //     {value: '50%', label: 'Delivery Time Reduction'}
+  //   ],
+  //   image: '/projects/cg.png',
+  //   url: 'https://www.constellation-global.com/',
+  // },
+  // {
+  //   id: 'petrite',
+  //   name: 'Petrite',
+  //   description: 'For pet lovers, by pet lovers - Everything your pet needs to stay healthy and happy.',
+  //   category: 'E-Commerce',
+  //   features: [ 'User-friendly interface', 'Secure payment gateway', 'Real-time order tracking' ],
+  //   technologies: [ 'Flutter', 'Firebase', 'Algolia' ],
+  //   metrics: [
+  //     {value: '70%', label: 'User Retention'},
+  //     {value: '50%', label: 'Delivery Time Reduction'}
+  //   ],
+  //   image: '/projects/petrite.png',
+  //   url: 'https://www.petrite.ng/',
+  // }
 ];
 
 const filteredProjects = computed(() =>

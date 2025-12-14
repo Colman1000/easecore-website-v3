@@ -41,13 +41,13 @@ const team: TeamMember[] = [
     description: 'Expert in cloud architecture and enterprise solutions.',
     image: '/team/tc.png',
   },
-  {
-    id: 3,
-    name: 'Kalu, Samuel',
-    position: 'Head of Innovation',
-    description: 'Leading our R&D initiatives in AI and emerging technologies.',
-    image: '/team/sam.jpg',
-  },
+  // {
+  //   id: 3,
+  //   name: 'Kalu, Samuel',
+  //   position: 'Head of Innovation',
+  //   description: 'Leading our R&D initiatives in AI and emerging technologies.',
+  //   image: '/team/sam.jpg',
+  // },
   {
     id: 4,
     name: 'Olobo, Maji',
@@ -104,7 +104,7 @@ const techStack: TechStack[] = [
       <!-- Team Highlights -->
       <div class="mb-24">
         <h3 class="text-2xl font-bold text-center mb-8">Our Leadership Team</h3>
-        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div v-for="(member, index) in team"
                :key="member.id"
                class="text-center"
