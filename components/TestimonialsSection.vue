@@ -101,7 +101,7 @@ const clientLogos = [
   {id: 1, name: 'TechCorp', src: '/logos/paw-print.svg'},
   {id: 2, name: 'Era Care', src: '/logos/eracare.png'},
   {id: 3, name: 'Shell', src: '/logos/shell.svg'},
-  {id: 4, name: 'Zebitech', src: '/logos/zebitech.png'},
+  // {id: 4, name: 'Zebitech', src: '/logos/zebitech.png'},
 ];
 </script>
 
@@ -211,7 +211,7 @@ const clientLogos = [
       </div>
 
       <!-- Company Logos -->
-      <div class="hidden md:grid mt-16 grid-cols-2 md:grid-cols-4 gap-8">
+      <div class="hidden md:grid mt-16 grid-cols-2 md:grid-cols-3 gap-8">
         <img v-for="(logo, index) in clientLogos"
              :key="logo.id"
              :src="logo.src"
